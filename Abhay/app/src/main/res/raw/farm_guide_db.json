@@ -1,0 +1,384 @@
+[
+  {
+    "id": "leaf_spot",
+    "category": "DISEASE",
+    "titleEn": "Leaf Spot (Fungal & Bacterial)",
+    "titleHi": "पत्ती धब्बा रोग (फफूंद व जीवाणु)",
+    "titleMr": "पानांवरील ठिपके रोग (बुरशी व जिवाणू)",
+    "summaryEn": "Dark brown or yellow-ringed spots on leaves caused by excess leaf wetness and fungal spores.",
+    "summaryHi": "पत्तियों पर अत्यधिक नमी और फफूंद के कारण भूरे या पीले घेरे वाले धब्बे पड़ जाते हैं।",
+    "summaryMr": "पानांवरील अति ओलावा आणि बुरशीमुळे तपकिरी किंवा पिवळसर कडा असलेले ठिपके पडतात.",
+    "pointsEn": [
+      "Symptoms: Circular brown/black spots that merge and cause leaves to yellow and drop early.",
+      "Immediate action: Prune infected lower leaves and keep the soil area around plants clean.",
+      "Organic remedy: Spray diluted neem oil (5 ml/liter water) or baking soda + mild soap solution weekly.",
+      "Treatment: Use a recommended copper-based fungicide or Mancozeb as per label instructions.",
+      "Prevention: Water only at the roots in the morning; avoid splashing water onto leaves."
+    ],
+    "pointsHi": [
+      "लक्षण: गोल भूरे या काले धब्बे जो फैलकर पत्तियों को पीला कर देते हैं और गिरा देते हैं।",
+      "तुरंत उपाय: निचली संक्रमित पत्तियों को हटाकर खेत से दूर नष्ट करें।",
+      "जैविक उपाय: नीम तेल (5 मिली/लीटर पानी) का सप्ताह में एक बार छिड़काव करें।",
+      "उपचार: लेबल निर्देशानुसार कॉपर आधारित फफूंदनाशक या मैंकोजेब का उपयोग करें।",
+      "बचाव: सुबह के समय केवल जड़ों में पानी दें; पत्तियों को भीगने से बचाएं।"
+    ],
+    "pointsMr": [
+      "लक्षणे: गोल तपकिरी/काळे ठिपके जे वाढून पाने पिवळी पडतात आणि गळतात.",
+      "तात्काळ उपाय: रोगट खालची पाने काढून शेताबाहेर नष्ट करा.",
+      "सेंद्रिय उपाय: कडुनिंब तेल (५ मिली/लीटर पाणी) आठवड्यातून एकदा फवारा.",
+      "उपचार: लेबलवरील सूचनेनुसार ताम्रयुक्त बुरशीनाशक किंवा मॅन्कोझेब वापरा.",
+      "प्रतिबंध: सकाळी फक्त मुळांशी पाणी द्या; पाने ओली होऊ देऊ नका."
+    ]
+  },
+  {
+    "id": "early_blight",
+    "category": "DISEASE",
+    "titleEn": "Early Blight (Tomato & Potato)",
+    "titleHi": "अगेती झुलसा (टमाटर व आलू)",
+    "titleMr": "करपा रोग / लवकर येणारा करपा (टोमॅटो व बटाटा)",
+    "summaryEn": "Target-like concentric brown rings starting on older bottom leaves during warm humid weather.",
+    "summaryHi": "गर्म व नम मौसम में पुरानी निचली पत्तियों पर छल्ले जैसे भूरे धब्बे दिखाई देते हैं।",
+    "summaryMr": "उबदार व दमट हवामानात जुन्या खालच्या पानांवर गोलाकार तपकिरी वलये दिसतात.",
+    "pointsEn": [
+      "Symptoms: Concentric bullseye rings inside brown lesions, slowly yellowing surrounding tissue.",
+      "Home remedy: Mulch base soil with dry straw to block fungal spores splashing from the ground.",
+      "Organic control: Apply Trichoderma-enriched compost near roots and spray neem extract.",
+      "Treatment: Copper oxychloride or Chlorothalonil spray at 7–10 day intervals if severe.",
+      "Prevention: Rotate tomato/potato plots yearly and leave airflow space between plants."
+    ],
+    "pointsHi": [
+      "लक्षण: भूरे धब्बों के अंदर लक्ष्य जैसे गोलाकार छल्ले बनते हैं।",
+      "घरेलू उपाय: मिट्टी से फफूंद छींटों को रोकने के लिए जड़ के पास सूखी घास की मल्चिंग करें।",
+      "जैविक नियंत्रण: जड़ों में ट्राइकोडर्मा युक्त खाद दें और नीम अर्क छिड़कें।",
+      "उपचार: गंभीर स्थिति में कॉपर ऑक्सीक्लोराइड का 7–10 दिन में छिड़काव करें।",
+      "बचाव: हर साल फसल चक्र अपनाएं और पौधों के बीच उचित दूरी रखें।"
+    ],
+    "pointsMr": [
+      "लक्षणे: तपकिरी डागांमध्ये वर्तुळाकार रिंग दिसतात आणि आजूबाजूचे पान पिवळे होते.",
+      "घरगुती उपाय: मातीतून बुरशी पानांवर उडू नये म्हणून मुळाशी कोरड्या गवताचे आच्छादन करा.",
+      "सेंद्रिय नियंत्रण: ट्रायकोडर्मायुक्त कंपोस्ट जमिनीत मिसळा व निंबोळी अर्क फवारा.",
+      "उपचार: तीव्र प्रादुर्भाव असल्यास ७–१० दिवसांच्या अंतराने कॉपर ऑक्सिक्लोराईड फवारा.",
+      "प्रतिबंध: दरवर्षी पिकांची फेरपालट करा आणि रोपांमध्ये हवा खेळती ठेवा."
+    ]
+  },
+  {
+    "id": "powdery_mildew",
+    "category": "DISEASE",
+    "titleEn": "Powdery Mildew",
+    "titleHi": "चूर्णिल आसिता (सफेद फफूंदी)",
+    "titleMr": "भुरी रोग (पांढरी बुरशी)",
+    "summaryEn": "White flour-like powdery patches spread across leaves, buds, and tender shoots.",
+    "summaryHi": "पत्तियों, कलियों और कोमल तनों पर आटे जैसी सफेद पाउडर की परत जम जाती है।",
+    "summaryMr": "पाने, कळ्या आणि कोवळ्या शेंड्यांवर पिठासारखा पांढरा थर दिसतो.",
+    "pointsEn": [
+      "Symptoms: White dusty spots on upper leaf surfaces leading to curling and stunted growth.",
+      "Easy home remedy: Mix 1 part cow milk with 9 parts water and spray in bright morning sun.",
+      "Baking soda mix: 1 tsp baking soda + 1 liter water + 2 drops liquid soap for mild cases.",
+      "Treatment: Wettable sulfur spray in cool morning hours (avoid hot midday spraying).",
+      "Prevention: Prune crowded branches so sunlight reaches all inner leaves."
+    ],
+    "pointsHi": [
+      "लक्षण: पत्ती की ऊपरी सतह पर सफेद पाउडर जैसे धब्बे और पत्तियों का मुड़ना।",
+      "सरल घरेलू उपाय: 1 भाग कच्चे दूध में 9 भाग पानी मिलाकर सुबह धूप में छिड़कें।",
+      "बेकिंग सोडा घोल: 1 लीटर पानी में 1 छोटा चम्मच बेकिंग सोडा मिलाकर हल्के रोग में छिड़कें।",
+      "उपचार: सुबह ठंडे समय में घुलनशील सल्फर का छिड़काव करें।",
+      "बचाव: घनी टहनियों की छंटाई करें ताकि अंदर धूप और हवा पहुंच सके।"
+    ],
+    "pointsMr": [
+      "लक्षणे: पानांच्या वरच्या बाजूला पांढऱ्या पिठासारखा थर आणि पाने वाकणे.",
+      "सोपा घरगुती उपाय: १ भाग कच्चे दूध आणि ९ भाग पाणी मिसळून सकाळी उन्हात फवारा.",
+      "बेकिंग सोडा मिश्रण: १ लीटर पाण्यात १ चमचा बेकिंग सोडा मिसळून सौम्य प्रादुर्भावावर फवारा.",
+      "उपचार: सकाळच्या थंड वेळेत पाण्यात विरघळणारे गंधक (सल्फर) फवारा.",
+      "प्रतिबंध: दाट फांद्यांची छाटणी करा जेणेकरून सर्व पानांना सूर्यप्रकाश मिळेल."
+    ]
+  },
+  {
+    "id": "rice_wheat_diseases",
+    "category": "DISEASE",
+    "titleEn": "Rice & Wheat Cereal Diseases (Blast & Rust)",
+    "titleHi": "धान और गेहूं के रोग (ब्लास्ट व रतुआ)",
+    "titleMr": "तांदूळ व गहू पिकांचे रोग (ब्लास्ट व तांबेरा)",
+    "summaryEn": "Manage Rice Blast (spindle-shaped leaf spots) and Wheat Yellow/Brown Rust with resistant seeds and proper spacing.",
+    "summaryHi": "प्रतिरोधी बीजों और उचित दूरी से धान के ब्लास्ट और गेहूं के रतुआ (तांबेरा) रोग की रोकथाम करें।",
+    "summaryMr": "प्रतिकारक बियाणे व योग्य अंतरामुळे धान्यातील ब्लास्ट व गव्हातील तांबेरा रोगाचे नियंत्रण करा.",
+    "pointsEn": [
+      "Rice Blast (Pyricularia oryzae): Spindle-shaped gray-centered spots on paddy leaves. Treatment: Tricyclazole fungicide spray at tillering stage.",
+      "Wheat Rust (Puccinia spp.): Yellow or brown pustules on wheat leaves and stems. Treatment: Propiconazole spray and use certified rust-resistant seed varieties.",
+      "Organic control: Seed treatment with Pseudomonas fluorescens or Trichoderma before sowing.",
+      "Water management: Avoid continuous stagnant flooding in rice fields; practice intermittent drainage."
+    ],
+    "pointsHi": [
+      "धान का ब्लास्ट: धान की पत्तियों पर आंख के आकार के धब्बे। उपचार: ट्राइसाइक्लाजोल फफूंदनाशक का छिड़काव।",
+      "गेहूं का रतुआ (तांबेरा): पत्तियों और तनों पर पीले-भूरे फफोले। उपचार: प्रोपिकोनाज़ोल का छिड़काव और प्रमाणित बीज उपयोग करें।",
+      "जैविक नियंत्रण: बुवाई से पहले बीजों का ट्राइकोडर्मा या स्यूडोमोनास से उपचार करें।",
+      "जल प्रबंधन: धान के खेत में लगातार पानी भरा न रखें, बीच में सूखा रखें।"
+    ],
+    "pointsMr": [
+      "धान्याचा ब्लास्ट: पानांवर डोळ्याच्या आकाराचे राखाडी ठिपके. उपचार: ट्रायसायक्लाझोल फुरूंदनाशक फवारा.",
+      "गव्हाचा तांबेरा: पानांवर पिवळसर किंवा तपकिरी पुटकुळ्या. उपचार: प्रोपिकोनाझोल फवारणी व प्रमाणित बियाणे वापरा.",
+      "सेंद्रिय नियंत्रण: पेरणीपूर्वी बियाण्याला ट्रायकोडर्मा किंवा स्यूडोमोनास प्रक्रिया द्या.",
+      "पाणी व्यवस्थापन: धान्यात सतत पाणी साचून ठेवू नका, मधूनच शेत कोरडे करा."
+    ]
+  },
+  {
+    "id": "onion_vegetable_diseases",
+    "category": "DISEASE",
+    "titleEn": "Onion Purple Blotch & Vegetable Pts",
+    "titleHi": "प्याज का बैंगनी धब्बा और सब्जी के रोग",
+    "titleMr": "कांद्याचा जांभळा करपा व भाजीपाला रोग",
+    "summaryEn": "Target purple lesions on onion leaves and bulb rot caused by humid weather and excess nitrogen.",
+    "summaryHi": "नम मौसम और अत्यधिक नाइट्रोजन के कारण प्याज पर बैंगनी धब्बे और कंद सड़न रोग।",
+    "summaryMr": "दमट हवामानामुळे कांद्याच्या पानांवर जांभळे डाग व कंद सडण्याची समस्या.",
+    "pointsEn": [
+      "Onion Purple Blotch: Small water-soaked lesions turning purple with yellow halos. Treatment: Mancozeb or Dithane M-45 spray with sticker.",
+      "Bulb Rot prevention: Cure onions properly after harvest in shade; avoid excessive nitrogen fertilizer.",
+      "Chili/Tomato Leaf Curl: Transmitted by whiteflies. Control: Yellow sticky traps and neem oil spray.",
+      "Brinjal Shoot & Fruit Borer: Prune damaged drooping shoots immediately and destroy them."
+    ],
+    "pointsHi": [
+      "प्याज का बैंगनी धब्बा: पानी जैसे धब्बे जो बाद में बैंगनी हो जाते हैं। उपचार: मैंकोजेब या डाइथेन एम-45 का छिड़काव करें।",
+      "कंद सड़न बचाव: कटाई के बाद प्याज को छाया में सुखाएं; अधिक नाइट्रोजन न दें।",
+      "मिर्च/टमाटर पत्ती मरोड़: सफेद मक्खी द्वारा फैलता है। नियंत्रण: पीले चिपचिपे ट्रैप और नीम तेल।",
+      "बैंगन का फल छेदक: मुरझाए हुए तनों को तुरंत काटकर नष्ट करें।"
+    ],
+    "pointsMr": [
+      "कांद्याचा जांभळा करपा: पाण्यासारखे डाग पडून जांभळे होणे. उपचार: मॅन्कोझेब किंवा डायथेन एम-४५ फवारा.",
+      "कंद सड प्रतिबंध: काढणीनंतर कांदे सावलीत चांगले वाळवा; अति नत्रयुक्त खत टाळा.",
+      "मिरची/टोमॅटो नागअळी व कर्लिंग: पांढऱ्या माशीमुळे पसरते. नियंत्रण: पिवळे चिकट सापळे व कडुनिंब तेल.",
+      "वांग्याचे शेंडे व फळ पोखरणारी अळी: अशी ग्रस्त पाने व शेंडे त्वरित छाटून नष्ट करा."
+    ]
+  },
+  {
+    "id": "fruit_millet_care",
+    "category": "DISEASE",
+    "titleEn": "Fruit Trees & Millet Cereal Protection",
+    "titleHi": "फलदार वृक्ष और मिलेट (बाजरा/रागी) सुरक्षा",
+    "titleMr": "फळझाडे व तृणधान्य (बाजरी/नागली) संरक्षण",
+    "summaryEn": "Manage fruit canker, powdery mildew in grapes/mangoes, and smut in millets with organic sprays.",
+    "summaryHi": "फल केंकर, अंगूर-आम में फफूंद और बाजरा-रागी में कंडुआ रोग की जैविक रोकथाम।",
+    "summaryMr": "फळझाडांचे कर्करोग, द्राक्ष/आंब्यावरील भुरी आणि बाजरी/नागलीवरील काजळी रोगाचे नियंत्रण.",
+    "pointsEn": [
+      "Fruit Canker (Citrus/Mango): Corky lesions on fruits and twigs. Treatment: Copper oxychloride + streptomycin spray after harvest.",
+      "Millet Smut (Jowar/Bajra): Grain turning into black spore masses. Treatment: Seed dressing with Thiram or Trichoderma before sowing.",
+      "Fruit Tree Pruning: Open center pruning allows sunlight penetration and prevents fungal fruit rot.",
+      "Organic Orchards: Use pheromone traps to monitor fruit flies in mango and guava orchards."
+    ],
+    "pointsHi": [
+      "फल केंकर (नींबू/आम): फलों पर खुरदरे धब्बे। उपचार: कटाई के बाद कॉपर ऑक्सीक्लोराइड और स्ट्रेप्टोमाइसिन छिड़काव।",
+      "मिलेट कंडुआ रोग (ज्वार/बाजरा): दानों का काला पड़ जाना। उपचार: बुवाई से पहले थीरम या ट्राइकोडर्मा से बीज उपचार।",
+      "फलों की छंटाई: पेड़ों की बीच की शाखाएं काटने से धूप अंदर जाती है और फल सड़ने से बचते हैं।",
+      "जैविक बागवानी: आम और अमरूद के बागों में फल मक्खी रोकने के लिए फेरोमोन ट्रैप लगाएं।"
+    ],
+    "pointsMr": [
+      "फळ कँकर (लिंबू/आंबा): फळांवर चट्टे पडणे. उपचार: काढणीनंतर कॉपर ऑक्सिक्लोराईड + स्टेप्टोमायसिन फवारा.",
+      "बाजरी/ज्वारीवरील काजळी रोग: दाण्यांचे काळ्या पावडरमध्ये रूपांतर होणे. उपचार: पेरणीपूर्वी बीजप्रक्रिया द्या.",
+      "छाटणी: फळबागेत सूर्यप्रकाश खेळता राहण्यासाठी झाडांच्या फांद्यांची योग्य छाटणी करा.",
+      "सेंद्रिय फळबाग: आंबा व पेरूच्या बागेत फळमाशी नियंत्रणासाठी कामगंध सापळे (Pheromone traps) लावा."
+    ]
+  },
+  {
+    "id": "smart_irrigation",
+    "category": "IRRIGATION",
+    "titleEn": "Smart Watering & Drip Saving",
+    "titleHi": "स्मार्ट सिंचाई व पानी की बचत",
+    "titleMr": "स्मार्ट सिंचन व पाण्याची बचत",
+    "summaryEn": "Save 40–60% water and grow healthier crops using drip lines, mulching, and early morning watering.",
+    "summaryHi": "ड्रिप सिंचाई, मल्चिंग और सुबह सिंचाई से 40–60% पानी बचाकर अधिक पैदावार लें।",
+    "summaryMr": "ठिबक सिंचन, आच्छादन आणि सकाळच्या पाणी देण्यामुळे ४०–६०% पाण्याची बचत करा.",
+    "pointsEn": [
+      "Best time to water: 5:30 AM to 8:30 AM when evaporation is lowest and leaves dry fast.",
+      "Drip irrigation advantage: Delivers exact moisture directly to roots, stopping leaf fungus.",
+      "Mulching trick: Cover soil with dry leaves or straw to cut evaporation loss by up to 40%.",
+      "Soil finger check: Press soil 5 cm deep — water only when it feels dry and crumbly.",
+      "Avoid midday flooding: Hot afternoon watering wastes water and can shock tender roots."
+    ],
+    "pointsHi": [
+      "सिंचाई का सही समय: सुबह 5:30 से 8:30 बजे तक, जब वाष्पीकरण सबसे कम होता है।",
+      "ड्रिप सिंचाई लाभ: पानी सीधे जड़ों में पहुंचता है, जिससे पत्ती रोग नहीं होते।",
+      "मल्चिंग उपाय: सूखे पत्तों या पुआल से मिट्टी ढंकें; नमी 40% तक अधिक टिकती है।",
+      "मिट्टी जांच: 5 सेमी नीचे उंगली से मिट्टी देखें — सूखी होने पर ही पानी दें।",
+      "दोपहर में पानी न दें: तेज धूप में पानी उड़ जाता है और जड़ों को नुकसान होता है।"
+    ],
+    "pointsMr": [
+      "पाणी देण्याची योग्य वेळ: सकाळी ५:३० ते ८:३० या वेळेत बाष्पीभवन सर्वात कमी असते.",
+      "ठिबक सिंचनाचा फायदा: पाणी थेट मुळांना मिळते व पानांवरील बुरशीजन्य रोग टळतात.",
+      "मल्चिंग (आच्छादन): सुका पालापाचोळा किंवा गवत पसरल्यास ४०% पाणी वाचते.",
+      "माती चाचणी: ५ सेमी खोल बोटाने ओलावा तपासा — कोरडे वाटल्यावरच पाणी द्या.",
+      "दुपारी पाणी देणे टाळा: कडक उन्हात पाणी वाया जाते व मुळांना धक्का बसतो."
+    ]
+  },
+  {
+    "id": "npk_balance",
+    "category": "NPK",
+    "titleEn": "NPK Factor & Deficiency Signs",
+    "titleHi": "NPK संतुलन और कमी के लक्षण",
+    "titleMr": "NPK संतुलन व कमतरतेची लक्षणे",
+    "summaryEn": "Nitrogen (N), Phosphorus (P), and Potassium (K) are the three pillars of strong, high-yield crops.",
+    "summaryHi": "नाइट्रोजन (N), फॉस्फोरस (P) और पोटाश (K) अच्छी फसल पैदावार के तीन मुख्य आधार हैं।",
+    "summaryMr": "नत्र (N), स्फुरद (P) आणि पालाश (K) हे भरपूर उत्पादनाचे तीन मुख्य आधारस्तंभ आहेत.",
+    "pointsEn": [
+      "Nitrogen (N) — Leaf growth: Deficiency turns older leaves pale yellow. Remedy: vermicompost, cow dung manure, neem cake.",
+      "Phosphorus (P) — Roots & flowers: Deficiency causes purplish tint and weak roots. Remedy: bone meal, rock phosphate, compost.",
+      "Potassium (K) — Immunity & fruit: Deficiency scorches leaf edges brown. Remedy: wood ash (small dose), banana-peel compost.",
+      "Golden rule: Test soil pH (ideal 6.0–7.0) before adding heavy chemical fertilizers.",
+      "Split doses: Apply small amounts at sowing, vegetative, and flowering stages to avoid waste."
+    ],
+    "pointsHi": [
+      "नाइट्रोजन (N) — पत्ती विकास: कमी से पुरानी पत्तियां पीली पड़ती हैं। उपाय: वर्मीकम्पोस्ट, गोबर खाद, नीम खली।",
+      "फॉस्फोरस (P) — जड़ व फूल: कमी से पत्तियां बैंगनी झलक लेती हैं। उपाय: रॉक फॉस्फेट व जैविक खाद।",
+      "पोटाश (K) — फल व रोग प्रतिरोधक शक्ति: कमी से पत्तियों के किनारे झुलसते हैं। उपाय: थोड़ी लकड़ी की राख, केले के छिलके की खाद।",
+      "मुख्य नियम: भारी खाद डालने से पहले मिट्टी का pH (आदर्श 6.0–7.0) जांचें।",
+      "विभाजित खुराक: एक बार में डालने के बजाय बुवाई, वृद्धि और फूल आने पर थोड़ी-थोड़ी मात्रा दें।"
+    ],
+    "pointsMr": [
+      "नत्र (N) — पानांची वाढ: कमतरतेमुळे जुनी पाने पिवळी पडतात. उपाय: गांडूळ खत, शेणखत, निंबोळी पेंड.",
+      "स्फुरद (P) — मुळे व फुले: कमतरतेमुळे पानांना जांभळट झाक येते. उपाय: रॉक फॉस्फेट, सेंद्रिय कंपोस्ट.",
+      "पालाश (K) — फळे व रोगप्रतिकारक शक्ती: कमतरतेमुळे पानांच्या कडा करपतात. उपाय: थोडी लाकडाची राख, केळीच्या सालीचे खत.",
+      "मुख्य नियम: रासायनिक खते वापरण्यापूर्वी मातीचा सामू (pH ६.०–७.०) तपासा.",
+      "विभागून मात्रा: पेरणी, वाढ आणि फुलोरा अशा टप्प्यांवर विभागून खत द्या."
+    ]
+  },
+  {
+    "id": "pest_control",
+    "category": "PESTS",
+    "titleEn": "Eco-Friendly Pest Control",
+    "titleHi": "जैविक कीट नियंत्रण उपाय",
+    "titleMr": "नैसर्गिक कीड नियंत्रण उपाय",
+    "summaryEn": "Protect crops from aphids, whiteflies, and borers using low-cost homemade neem and trap methods.",
+    "summaryHi": "एफिड्स, सफेद मक्खी और इल्ली से सस्ते घरेलू नीम स्प्रे व ट्रैप द्वारा फसल की रक्षा करें।",
+    "summaryMr": "मावा, पांढरी माशी आणि अळीपासून कमी खर्चाच्या घरगुती निंबोळी अर्काने व सापळ्यांनी रक्षण करा.",
+    "pointsEn": [
+      "Neem oil spray: 5 ml cold-pressed neem oil + 2 ml mild soap in 1 liter water every 7–10 days.",
+      "Yellow sticky traps: Hang near vegetable beds to catch whiteflies and aphids naturally.",
+      "Check leaf undersides: Early eggs and small insects usually hide underneath new leaves.",
+      "Intercropping: Plant marigold or coriander along borders to repel harmful insects.",
+      "Encourage helpers: Avoid harsh broad-spectrum sprays that kill helpful ladybugs and bees."
+    ],
+    "pointsHi": [
+      "नीम तेल स्प्रे: 1 लीटर पानी में 5 मिली नीम तेल + 2 मिली हल्का साबुन मिलाकर 7–10 दिन में छिड़कें।",
+      "पीले चिपचिपे ट्रैप: सफेद मक्खी और माहू को प्राकृतिक रूप से पकड़ने के लिए लगाएं।",
+      "पत्तियों के नीचे देखें: कीटों के अंडे अक्सर नई पत्तियों के निचले हिस्से में छिपे होते हैं।",
+      "सह-फसल: खेत की मेड़ पर गेंदा या धनिया लगाएं ताकि कीट दूर रहें।",
+      "मित्र कीट बचाएं: मधुमक्खियों और लेडीबग को नुकसान पहुंचाने वाली तेज दवाओं से बचें।"
+    ],
+    "pointsMr": [
+      "कडुनिंब तेल फवारणी: १ लीटर पाण्यात ५ मिली निंबोळी तेल + २ मिली सौम्य साबण मिसळून ७–१० दिवसांनी फवारा.",
+      "पिवळे चिकट सापळे: पांढरी माशी व मावा नियंत्रणासाठी पिकांच्या वरच्या पातळीवर लावा.",
+      "पानांची खालची बाजू तपासा: किडींची अंडी सहसा कोवळ्या पानांच्या खालच्या बाजूला असतात.",
+      "आंतरपीक: बांधावर झेंडू किंवा कोथिंबीर लावल्याने हानिकारक कीड दूर राहतात.",
+      "मित्र किडी जपा: मधमाशा आणि ढाल किड्यांना हानिकारक ठरणारी तीव्र औषधे टाळा."
+    ]
+  },
+  {
+    "id": "tip_neem_formula",
+    "category": "TIPS",
+    "titleEn": "Homemade Neemastra & Organic Pesticides",
+    "titleHi": "घरेलू नीमास्त्र व जैविक कीटनाशक विधि",
+    "titleMr": "घरगुती नीमास्त्र व सेंद्रिय कीटकनाशक पद्धत",
+    "summaryEn": "Step-by-step preparation of powerful, zero-cost organic pest repellents using neem leaves and cow dung.",
+    "summaryHi": "नीम की पत्तियों और गोबर से शक्तिशाली व शून्य-लागत जैविक कीटनाशक बनाने की विधि।",
+    "summaryMr": "कडुनिंबाची पाने व शेणापासून शक्तिशाली व शून्य खर्चाचे सेंद्रिय कीटकनाशक तयार करण्याची पद्धत.",
+    "pointsEn": [
+      "Neemastra Recipe: Boil 10 kg crushed fresh neem leaves + 2 kg cow dung + 5 liters cow urine in 200L drum for 48 hours. Strain and spray to repel sucking pests and caterpillars instantly.",
+      "Agniastra Formula: Boil 5kg crushed neem leaves, 500g green chili, 500g garlic paste, 2kg tobacco leaves in 10 liters cow urine down to half. Dilute 1 liter in 100 liters water for tough borers.",
+      "Application Timing: Always spray organic formulas in the cool evening hours so sunlight does not break down active botanical compounds.",
+      "Safety: Natural extracts are completely residue-free and safe for beneficial bees and ladybugs."
+    ],
+    "pointsHi": [
+      "नीमास्त्र विधि: 10 किलो कुचली हुई नीम पत्ती + 2 किलो गोबर + 5 लीटर गोमूत्र को 200 लीटर ड्रम में 48 घंटे रखें। छानकर छिड़कें।",
+      "अग्निअस्त्र विधि: 5 किलो नीम पत्ती, 500 ग्राम हरी मिर्च, 500 ग्राम लहसुन और 2 किलो तंबाकू को 10 लीटर गोमूत्र में उबालें। 1 लीटर घोल को 100 लीटर पानी में मिलाकर छिड़कें।",
+      "छिड़काव का समय: हमेशा ठंडे शाम के समय छिड़काव करें ताकि धूप से botanical तत्व नष्ट न हों।",
+      "सुरक्षा: ये प्राकृतिक घोल अवशेष-मुक्त हैं और मित्र कीटों के लिए सुरक्षित हैं।"
+    ],
+    "pointsMr": [
+      "नीमास्त्र कृती: १० किलो कडुनिंबाची ठेचलेली पाने + २ किलो शेण + ५ लीटर गोमूत्र २०० लीटर ड्रममध्ये ४८ तास ठेवा. गाळून फवारा.",
+      "अग्निअस्त्र पद्धत: ५ किलो कडुनिंबाची पाने, ५०० ग्रॅम हिरवी मिरची, ५०० ग्रॅम लसूण पेस्ट १० लीटर गोमूत्रात उकळून गाळून घ्या. १ लीटर द्रावण १०० लीटर पाण्यात मिसळून फवारा.",
+      "फवारणीची वेळ: सेंद्रिय कीटकनाशकांची फवारणी नेहमी संध्याकाळच्या वेळी करा.",
+      "सुरक्षा: हे नैसर्गिक अर्क विषमुक्त असून मधमाशा व मित्र कीटकांना अजिबात बाधत नाहीत."
+    ]
+  },
+  {
+    "id": "tip_crop_rotation",
+    "category": "TIPS",
+    "titleEn": "Seasonal Crop Rotation & Multi-Cropping",
+    "titleHi": "मौसमी फसल चक्र और अंतःफसल (इंटरक्रॉपिंग)",
+    "titleMr": "हंगामी पीक फेरपालट व आंतरपीक पद्धत",
+    "summaryEn": "Rotate heavy feeders with legumes to naturally enrich soil nitrogen and stop soil-borne diseases.",
+    "summaryHi": "भारी खाद चाहने वाली फसलों के बाद दलहन (दलहनी फसलें) उगाकर मिट्टी में नाइट्रोजन प्राकृतिक रूप से बढ़ाएं।",
+    "summaryMr": "जास्त खत लागणाऱ्या पिकांनंतर कडधान्ये उगवून जमिनीत नत्राचे प्रमाण नैसर्गिकरीत्या वाढवा.",
+    "pointsEn": [
+      "Nitrogen Fixation: Plant moong, urad, or soybean between cereal seasons. Root nodules fix atmospheric nitrogen directly into the soil.",
+      "Disease Break: Alternating solanaceous crops (tomato, potato) with non-host crops (corn, millets) prevents soil fungal build-up.",
+      "Multi-Cropping Benefit: Growing pigeon pea (tur) with cotton or ragi with field beans maximizes field income and balances soil nutrients.",
+      "Weed Suppression: Dense companion planting leaves zero space for unwanted weeds to sprout."
+    ],
+    "pointsHi": [
+      "नाइट्रोजन स्थिरीकरण: अनाज फसलों के बीच मूंग, उड़द या सोयाबीन उगाएं। जड़ें हवा से नाइट्रोजन मिट्टी में बांधती हैं।",
+      "रोग रोकथाम: टमाटर/आलू के बाद मक्का या बाजरा उगाने से मिट्टी की फफूंद खत्म होती है।",
+      "आंतरपीक लाभ: कपास के साथ अरहर या रागी के साथ सेम उगाने से आय बढ़ती है और मिट्टी संतुलित रहती है।",
+      "खरपतवार नियंत्रण: घनी सह-फसल उगाने से खरपतवार उगने का मौका नहीं मिलता।"
+    ],
+    "pointsMr": [
+      "नत्र स्थिरीकरण: तृणधान्यांच्या पिकांमध्ये मूग, उडीद किंवा सोयाबीन लावा. मुळांवरील गाठी हवेतील नत्र जमिनीत स्थिरावतात.",
+      "रोग प्रतिबंध: टोमॅटो/बटाट्यानंतर मका वा बाजरी घेतल्याने मातीतील बुरशीचा प्रादुर्भाव टळतो.",
+      "आंतरपिकाचा फायदा: कपाशीसोबत तूर किंवा नागलीसोबत चवळी लावल्याने उत्पन्न वाढते व जमीन ताजेतवाने राहते.",
+      "तण नियंत्रण: दाट मिश्र पिके घेतल्याने तणाला वाढायला संधी मिळत नाही."
+    ]
+  },
+  {
+    "id": "tip_soil_testing",
+    "category": "TIPS",
+    "titleEn": "Simple Home Soil Testing & NPK Care",
+    "titleHi": "सरल घरेलू मिट्टी जांच और NPK प्रबंधन",
+    "titleMr": "सोपी घरगुती माती चाचणी व NPK व्यवस्थापन",
+    "summaryEn": "Check your farm soil texture using a simple glass jar test and test pH at home without lab equipment.",
+    "summaryHi": "ग्लास जार टेस्ट से मिट्टी की बनावट जांचें और बिना लैब के घर पर pH टेस्ट करें।",
+    "summaryMr": "काचेच्या बरणीच्या साहाय्याने मातीचा पोत तपासा आणि प्रयोगशाळेविना घरच्या घरी सामू (pH) ओळखा.",
+    "pointsEn": [
+      "Glass Jar Texture Test: Fill a glass jar 1/3rd with farm soil, top with water and 1 drop dish soap. Shake well and let settle. Sand settles in 1 min, silt in 2 hours, clay in 24 hours to reveal your soil type.",
+      "Vinegar & Baking Soda pH Test: Mix soil with distilled water. Add baking soda — if it fizzes, soil is acidic (pH < 6). Add vinegar — if it fizzes, soil is alkaline (pH > 7). Ideal is neutral (6.0–7.0).",
+      "Organic NPK Boost: Use vermicompost for balanced N, rock phosphate for P, and banana peel water for K.",
+      "Moisture Retention: Mix well-rotted farmyard manure to improve water holding capacity in sandy soils."
+    ],
+    "pointsHi": [
+      "जार टेस्ट: कांच के जार में 1/3 हिस्सा मिट्टी और पानी भरकर हिलाएं। रेत 1 मिनट में, सिल्ट 2 घंटे में और चिकनी मिट्टी 24 घंटे में बैठ जाती है, जिससे मिट्टी का प्रकार पता चलता है।",
+      "सिरका और बेकिंग सोडा pH टेस्ट: मिट्टी में पानी मिलाकर बेकिंग सोडा डालें (बुलबुले उठे तो मिट्टी अम्लीय है)। सिरका डालने पर बुलबुले उठें तो मिट्टी क्षारीय है। आदर्श pH 6.0–7.0 है।",
+      "जैविक NPK पूर्ति: संतुलित N के लिए वर्मीकम्पोस्ट, P के लिए रॉक फॉस्फेट और K के लिए केले के छिलके का पानी दें।",
+      "जल धारण क्षमता: रेतीली मिट्टी में सड़ी हुई गोबर की खाद मिलाने से नमी अधिक टिकती है।"
+    ],
+    "pointsMr": [
+      "काच बरणी चाचणी: बरणीत १/३ माती व पाणी घालून हलवा. रेती १ मिनिटात, गाळ २ तासात आणि चिकण माती २४ तासात खाली बसते, ज्यामुळे मातीचा पोत कळतो.",
+      "व्हिनेगर व बेकिंग सोडा टेस्ट: मातीत पाणी मिसळून बेकिंग सोडा टाका (फुगे आल्यास माती आम्लधर्मी). व्हिनेगर टाकल्यावर फुगे आल्यास माती अल्कधर्मी. आदर्श pH ६.० ते ७.०.",
+      "सेंद्रिय NPK पूर्तता: समतोल नत्रासाठी गांडूळ खत, स्फुरदासाठी रॉक फॉस्फेट आणि पालाशासाठी केळीच्या सालीचे पाणी वापर.",
+      "पाणी धरून ठेवण्याची क्षमता: वालुकामय मातीत कुजलेले शेणखत मिसळल्याने ओलावा टिकून राहतो."
+    ]
+  },
+  {
+    "id": "tip_water_saving",
+    "category": "TIPS",
+    "titleEn": "Advanced Water-Saving & Drip Schedule",
+    "titleHi": "उन्नत जल बचत और ड्रिप सिंचाई शेड्युल",
+    "titleMr": "प्रगत जल बचत व ठिबक सिंचन वेळापत्रक",
+    "summaryEn": "Maximize every single drop of water with alternate wetting and drying (AWD) and smart drip timings.",
+    "summaryHi": "वैकल्पिक रूप से पानी देने (AWD) और स्मार्ट ड्रिप समय सारणी से पानी की हर बूंद का सदुपयोग करें।",
+    "summaryMr": "आळीपाळीने पाणी देणे (AWD) आणि ठिबकच्या योग्य वेळापत्रकामुळे पाण्याचा कार्यक्षम वापर करा.",
+    "pointsEn": [
+      "Critical Irrigation Stages: Never let crops lack water during flowering and pod/fruit formation stages, as water stress here drops yield by 50%.",
+      "Alternate Wetting & Drying: For paddy and row crops, let soil surface hairline-crack slightly before re-watering to encourage deep root systems.",
+      "Shade Net & Windbreaks: Planting border trees protects crops from hot dry winds that dry out leaf moisture rapidly.",
+      "Rainwater Harvesting Pits: Dig small recharge pits around field borders to capture monsoon runoff and recharge groundwater."
+    ],
+    "pointsHi": [
+      "नाजुक अवस्थाएं: फूल आने और फल/फली बनने के समय पानी की कमी न होने दें, वरना 50% तक पैदावार घट सकती है।",
+      "वैकल्पिक सिंचाई: मिट्टी की सतह पर हल्की दरारें आने पर ही दोबारा पानी दें, जिससे जड़ें गहराई तक जाती हैं।",
+      "छायादार पेड़ व विंडब्रेक: खेत की सीमा पर पेड़ लगाने से गर्म हवाओं से फसल बचती है।",
+      "वर्षा जल संचयन: खेत के किनारों पर छोटे गड्ढे बनाकर बारिश का पानी सहेजें और भूजल स्तर बढ़ाएं।"
+    ],
+    "pointsMr": [
+      "संवेदनशील अवस्था: फुलोरा येण्याच्या आणि फळ धरण्याच्या काळात पाण्याचा ताण पडू देऊ नका, अन्यथा ५०% उत्पादन घटू शकते.",
+      "आळीपाळीने पाणी: मातीवर हलक्या भेगा पडल्यावरच पाणी दिल्यास मुळे जमिनीत खोलवर जातात.",
+      "वारा प्रतिबंधक झाडे: शेताच्या बांधावर झाडे लावल्याने कोरड्या व उष्ण वाऱ्यांपासून पिकाचे रक्षण होते.",
+      "पावसाचे पाणी साठवण: शेताच्या कडेला शोष खड्डे (Recharge Pits) करून भूजल पातळी वाढवा."
+    ]
+  }
+]
